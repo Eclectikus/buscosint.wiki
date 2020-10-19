@@ -1,1 +1,1 @@
-**¡Bienvenido a la `wiki` de buscosint!**
+**Bienvenido a la `wiki` de buscosint**
