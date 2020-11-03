@@ -14,6 +14,7 @@
     - Tratamiento y visualización de datos
     - Herramientas genéricas y especializadas para el análisis de información
     - **...**
+- Campos tangenciales relacionados con la *seguridad informática*, *criptografía*, *legislación nacional e internacional*... son bienvenidos.
 - Evitar enlaces repetidos, irrelevantes o puramente comerciales y/o publicitarios
 - Evitar enlaces a entradas de blog específicas, si un blog es relevante para un tópico determinado, enlaza directamente a su página frontal
 - Si representas a una empresa o eres un freelance del sector, un enlace a la página corporativa o a tu página profesional es bienvenida, especialmente en el fichero específico para el ámbito hispano: [**`buscosintHISP.csv`**](https://github.com/Eclectikus/buscosint/blob/main/data/buscosintHISP.csv)
