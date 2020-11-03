@@ -1,6 +1,8 @@
 [![Version](https://img.shields.io/badge/buscOSINT-V.0.4-green)](https://buscosint.netlify.app/es/buscosintv0.4/buscosint04)
 
 - [Inicio](https://github.com/Eclectikus/buscosint/wiki/Inicio)
+    - [Prioridades de colaboración](https://github.com/Eclectikus/buscosint/wiki/Inicio#prioridades-de-colaboraci%C3%B3n)
+    - [Criterios de validez de enlaces y tópicos](https://github.com/Eclectikus/buscosint/wiki/Inicio#criterios-de-validez-de-enlaces-y-t%C3%B3picos)
 - [Cómo colaborar](https://github.com/Eclectikus/buscosint/wiki/C%C3%B3mo-colaborar)
     - [Añadir/eliminar enlaces y proponer mejoras](https://github.com/Eclectikus/buscosint/wiki/C%C3%B3mo-colaborar#a%C3%B1adireliminar-enlaces-y-proponer-mejoras)
     - [Selección de tópicos](https://github.com/Eclectikus/buscosint/wiki/C%C3%B3mo-colaborar#selecci%C3%B3n-de-t%C3%B3picos)
